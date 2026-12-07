@@ -1,7 +1,0 @@
-ali@ubuntu:~/invoicedesk$ python3 scripts/records.py create-before
-POST /invoices as tenant A -> 201  id=1 INV-0001 client=Northwind Cafe total=45000
-POST /invoices as tenant B -> 201  id=2 INV-0001 client=Harbor Apartments total=19000
-POST /invoices as tenant A -> 201  id=3 INV-0002 client=Lumen Books total=30000
-POST /invoices as tenant B -> 201  id=4 INV-0002 client=Greenleaf School total=26000
-POST /invoices as tenant B -> 201  id=5 INV-0003 client=Harbor Apartments total=54000
-saved 5 records to run/records_before.json

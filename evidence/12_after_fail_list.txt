@@ -1,5 +1,0 @@
-ali@ubuntu:~/invoicedesk$ python3 scripts/records.py list
-tenant                id  number    status due            total  created_at
-Acme Design Studio   GET /invoices -> HTTP 401 {'detail': 'invalid token'}
-Birch Plumbing Ltd   GET /invoices -> HTTP 401 {'detail': 'invalid token'}
-total invoices visible through the API: 0

@@ -1,8 +1,0 @@
-ali@ubuntu:~/invoicedesk$ ./scripts/restore.sh
-restoring from: /home/claude/invoicedesk/backups/invoicedesk-20261207T084108Z.db
-checksum ok, snapshot taken at 2026-12-07T08:41:09.029Z
-created clean volume: invoicedesk-restored-084338
-integrity: ok
-invoices in restored db: 5
-app is up on volume invoicedesk-restored-084338
-restore finished at 2026-12-07T08:43:39.416Z

@@ -1,8 +1,0 @@
-ali@ubuntu:~/invoicedesk$ ./scripts/db_status.sh
-container volume: invoicedesk-data
-db file size: 49152 bytes
-tenants        2 rows
-api_tokens     2 rows
-clients        4 rows
-invoices       7 rows
-invoice_items  8 rows

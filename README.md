@@ -82,14 +82,12 @@ For the demonstration, `./scripts/restore.sh` can be run again at any time. It a
 | Records lost | 2 (invoices 6 and 7) |
 | Proposed RTO / RPO | 30 min / 15 min, both met |
 
-Terminal output of every step is in `evidence/`.
 
 ## Layout
 
 ```
 app/          InvoiceDesk (same code as Practical Works 5-6)
 scripts/      backup, failure, restore and verification scripts
-evidence/     terminal output and JSON from the run
 docs/         pw7-8-report.pdf
 Dockerfile
 requirements.txt

@@ -1,8 +1,0 @@
-ali@ubuntu:~/invoicedesk$ python3 scripts/records.py list
-tenant                id  number    status due            total  created_at
-Acme Design Studio     1  INV-0001  draft  2026-12-20    450.00  2026-12-07T08:40:46.272445+00:00
-Acme Design Studio     3  INV-0002  draft  2026-12-22    300.00  2026-12-07T08:40:46.284001+00:00
-Birch Plumbing Ltd     2  INV-0001  draft  2026-12-18    190.00  2026-12-07T08:40:46.278112+00:00
-Birch Plumbing Ltd     4  INV-0002  draft  2026-12-28    260.00  2026-12-07T08:40:46.289912+00:00
-Birch Plumbing Ltd     5  INV-0003  draft  2027-01-05    540.00  2026-12-07T08:40:46.295172+00:00
-total invoices visible through the API: 5

@@ -1,7 +1,0 @@
-ali@ubuntu:~/invoicedesk$ python3 scripts/records.py times
-snapshot (restored):      2026-12-07T08:41:09.029Z
-failure started:          2026-12-07T08:43:32.561000+00:00
-read + write verified:    2026-12-07T08:43:39.500000+00:00
-recovery time:            0 min 6.9 s (6.9 s)
-potential data loss:      2 min 23.5 s (143.5 s)
-records actually lost:    2

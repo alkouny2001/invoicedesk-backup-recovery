@@ -1,4 +1,0 @@
-ali@ubuntu:~/invoicedesk$ ./scripts/simulate_failure.sh
-failure start:  2026-12-07T08:43:32.561Z
-app is up on volume invoicedesk-empty-084332
-the app is now running on an empty data store (invoicedesk-empty-084332)

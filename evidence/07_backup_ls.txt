@@ -1,7 +1,0 @@
-ali@ubuntu:~/invoicedesk$ ls -l backups/ && docker volume ls
-total 56
--rw-r--r-- 1 root root    65 Dec  7 08:41 LATEST
--rw-r--r-- 1 root root 49152 Dec  7 08:41 invoicedesk-20261207T084108Z.db
--rw-r--r-- 1 root root   456 Dec  7 08:41 invoicedesk-20261207T084108Z.db.meta.json
-DRIVER    VOLUME NAME
-local     invoicedesk-data
