@@ -74,11 +74,11 @@ For the demonstration, `./scripts/restore.sh` can be run again at any time. It a
 
 | | |
 |---|---|
-| Snapshot time | 2026-12-07T08:41:09.029Z |
-| Failure start | 2026-12-07T08:43:32.561Z |
-| Read and write verified | 2026-12-07T08:43:39.500Z |
-| Recovery time | 6.9 s |
-| Potential data loss window | 143.5 s |
+| Snapshot time | 2026-12-07T09:49:14.985Z |
+| Failure start | 2026-12-07T09:54:38.524Z |
+| Read and write verified | 2026-12-07T09:54:47.682Z |
+| Recovery time | 9.2 s |
+| Potential data loss window | 323.5 s |
 | Records lost | 2 (invoices 6 and 7) |
 | Proposed RTO / RPO | 30 min / 15 min, both met |
 
