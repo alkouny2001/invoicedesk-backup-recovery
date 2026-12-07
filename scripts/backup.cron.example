@@ -1,0 +1,3 @@
+# Example: run the backup every 15 minutes (matches the proposed RPO of 15 min).
+# Install with:  crontab -e   and paste the line below (fix the path first).
+*/15 * * * * cd /home/ali/invoicedesk && ./scripts/backup.sh >> backups/backup.log 2>&1

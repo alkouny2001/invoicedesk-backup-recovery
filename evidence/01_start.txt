@@ -1,0 +1,5 @@
+ali@ubuntu:~/invoicedesk$ docker run -d --name invoicedesk $RUN_ARGS -v invoicedesk-data:/data invoicedesk && sleep 4 && curl -s localhost:8000/health && echo && docker ps --format 'table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Mounts}}'
+d8dc2945db3402bfcf58c9b265822d57b79a60f2dfb1f1ae87d5313335a4e529
+{"status":"ok"}
+NAMES         IMAGE         STATUS         MOUNTS
+invoicedesk   invoicedesk   Up 4 seconds   invoicedesk-da…

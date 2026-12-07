@@ -1,0 +1,11 @@
+ali@ubuntu:~/invoicedesk$ ./scripts/db_status.sh && docker volume ls
+container volume: invoicedesk-empty-084332
+db file size: 49152 bytes
+tenants        0 rows
+api_tokens     0 rows
+clients        0 rows
+invoices       0 rows
+invoice_items  0 rows
+DRIVER    VOLUME NAME
+local     invoicedesk-data
+local     invoicedesk-empty-084332

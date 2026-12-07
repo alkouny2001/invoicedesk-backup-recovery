@@ -1,0 +1,22 @@
+ali@ubuntu:~/invoicedesk$ ./scripts/backup.sh
+{
+  "file": "invoicedesk-20261207T084108Z.db",
+  "snapshot_utc": "2026-12-07T08:41:09.029Z",
+  "sha256": "66a65066be50650754c9272a782e3d26d2083ecd1a4836d87ac358415511ce28",
+  "integrity_check": "ok",
+  "row_counts": {
+    "tenants": 2,
+    "clients": 4,
+    "invoices": 5,
+    "invoice_items": 6
+  },
+  "invoices": [
+    "INV-0001 (tenant 1)",
+    "INV-0001 (tenant 2)",
+    "INV-0002 (tenant 1)",
+    "INV-0002 (tenant 2)",
+    "INV-0003 (tenant 2)"
+  ]
+}
+backup written: /home/claude/invoicedesk/backups/invoicedesk-20261207T084108Z.db
+snapshot time:  2026-12-07T08:41:09.029Z

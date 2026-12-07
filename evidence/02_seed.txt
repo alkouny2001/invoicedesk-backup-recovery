@@ -1,0 +1,4 @@
+ali@ubuntu:~/invoicedesk$ docker exec invoicedesk python -m app.seed
+Database reset. Tenants:
+  Acme Design Studio   plan=free  token=tok_tenantA_acme_test
+  Birch Plumbing Ltd   plan=pro   token=tok_tenantB_birch_test

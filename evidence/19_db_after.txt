@@ -1,0 +1,10 @@
+ali@ubuntu:~/invoicedesk$ ./scripts/db_status.sh && docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Mounts}}'
+container volume: invoicedesk-restored-084338
+db file size: 49152 bytes
+tenants        2 rows
+api_tokens     2 rows
+clients        4 rows
+invoices       6 rows
+invoice_items  7 rows
+NAMES         STATUS         MOUNTS
+invoicedesk   Up 4 seconds   invoicedesk-re…

@@ -1,0 +1,8 @@
+{
+  "snapshot_utc": "2026-12-07T08:41:09.029Z",
+  "failure_start_utc": "2026-12-07T08:43:32.561000+00:00",
+  "verified_utc": "2026-12-07T08:43:39.500000+00:00",
+  "recovery_time_s": 6.9,
+  "data_loss_window_s": 143.5,
+  "records_lost": 2
+}

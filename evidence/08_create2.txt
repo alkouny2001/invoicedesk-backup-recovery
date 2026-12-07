@@ -1,0 +1,4 @@
+ali@ubuntu:~/invoicedesk$ python3 scripts/records.py create-after
+POST /invoices as tenant A -> 201  id=6 INV-0003 client=Northwind Cafe total=22000
+POST /invoices as tenant B -> 201  id=7 INV-0004 client=Greenleaf School total=54000
+saved 2 records to run/records_after.json
